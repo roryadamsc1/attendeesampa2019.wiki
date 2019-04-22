@@ -1,0 +1,3 @@
+Here is a map that includes attendee city and state.  There is also information, when available for the total intake (cats and dogs) of municipal shelter and live release rate.  
+
+`<iframe src='https://app.mapline.com/map/map_24f43358/Pz88bz8UGz8YDj8UbD93Pz8UPz9BaT8UNUkUPz8UP1UUPz8DCD' style='width:100%;height:500px;'></iframe><div style='font-size: 10px;'><a href='https://mapline.com' target='_blank'>Mapping by Mapline</a></div>`
